@@ -14748,15 +14748,15 @@
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128000000 +0000" stop="20261128030000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128000000 +0000" stop="20261128030000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128000000 +0000" stop="20261128030000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128000100 +0000" stop="20261128003200 +0000" channel="DisneyJunior.cl">
     <title>Supergatitos • A disfrutar / El zoom de Zsa-Zsa</title>
@@ -14911,14 +14911,6 @@
       <value>TVPG</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/quiendama.jpg" />
-  </programme>
-  <programme start="20261128000900 +0000" stop="20261128005400 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E6 — Niños y caos
-A una familia le encanta poder vivir al lado del abuelo, pero su casa ha sido invadida por el desorden de sus hijos. Kim llega para ayudarlos a crear un espacio personal y hacer que la casa funcione.</desc>
-    <episode-num>S1 E6</episode-num>
-    <icon src="https://iptv-epg.org/images/kIOYHSggl0RmGBEtFH0Qclz6hVom3eiIwADyqYdordUQ_xQ8TIf8NokRgNWNyd_a1KiCz0oLaf26P9spuPcqmvRIz6i0O81aI6GG5IdC1lOdrZa36RcDnJpj13WawtzobVBooDhAAqUZTpXQ6cnfnGK9Gu8RFpg" />
-    <title lang="es">¿Por qué compré esta casa?</title>
-    <title lang="en">Why the Heck Did I Buy This House?</title>
   </programme>
   <programme start="20261128000900 +0000" stop="20261128001500 +0000" channel="Tooncast.cl">
     <title>Hi Hi Puffy AmiYumi • A esquiar</title>
@@ -16101,14 +16093,6 @@ A una familia le encanta poder vivir al lado del abuelo, pero su casa ha sido in
     <episode-num system="onscreen">S4 E2</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/becker.jpg" />
   </programme>
-  <programme start="20261128005400 +0000" stop="20261128011700 +0000" channel="HGTV.ar">
-    <desc lang="es">S2 E6 — Cocina reversionada
-John y Anthony visitan Carmichael, California, para ayudar a una pareja joven con su cocina. Hacen un diseño increíble con concepto abierto, una isla de varios niveles y una bodega de vidrio.</desc>
-    <episode-num>S2 E6</episode-num>
-    <icon src="https://iptv-epg.org/images/GeEhXPIVLfYCAmTlRuBJpT4N92STrESnAYRABJgyoMWEs92FjfrI7HYrvj_UPzM2TlkpiVhTWqExvXXZ9xJ3EoXRgSdDNjsdnOcVWt2o2MUFWxh2StLeiVvyxD3nfdY0McWltPJ3nO9lJty_JIg_zYc-obWxFc1SvCMI1BXkgYiU26yA0Tbz558oiw" />
-    <title lang="es">Primos al rescate: cocinas desastrosas</title>
-    <title lang="en">America's Most Desperate Kitchens</title>
-  </programme>
   <programme start="20261128005900 +0000" stop="20261128015500 +0000" channel="AE.cl">
     <title>Las primeras 48 horas • Reincidir</title>
     <sub-title>Reincidir</sub-title>
@@ -16928,14 +16912,6 @@ John y Anthony visitan Carmichael, California, para ayudar a una pareja joven co
     <episode-num system="onscreen">S1E13</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sheepenlagranciudad.jpg" />
   </programme>
-  <programme start="20261128011700 +0000" stop="20261128013900 +0000" channel="HGTV.ar">
-    <desc lang="es">S8 E2 — Habitaciones principales en Washington
-El diseñador Vern Yip y un agente de bienes raíces local analizan tres renovaciones de habitaciones principales de $115,000 en Washington, DC.</desc>
-    <episode-num>S8 E2</episode-num>
-    <icon src="https://iptv-epg.org/images/f0sPm-CJu7bhEZW7SPkhXl1pLzHueIOuDLjO5GilJ1R7JCy33A33yzMY2cyN-3XSPK8wkWQ92qvz8C_CJveI_kJmRIDqpgU-XIYWEH3mj1LHebu_O3yJoZHmIkUPQ4vcP9Nj8lSiFPSarTnV4SpB7nTdz2MgYnlZA3Ln_IosZ33ivDNXG7c-PantEw" />
-    <title lang="es">La mejor inversión</title>
-    <title lang="en">Bang for Your Buck</title>
-  </programme>
   <programme start="20261128011700 +0000" stop="20261128011800 +0000" channel="Tooncast.cl">
     <title>Sheep en la gran ciudad • It's a Sheep's Life</title>
     <sub-title>It's a Sheep's Life</sub-title>
@@ -17512,14 +17488,6 @@ El diseñador Vern Yip y un agente de bienes raíces local analizan tres renovac
       <value>TVPG</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tedebounacelebridadesyautos.jpg" />
-  </programme>
-  <programme start="20261128013900 +0000" stop="20261128022200 +0000" channel="HGTV.ar">
-    <desc lang="es">S3 E14 — Cuevas y el espacio
-Eche un vistazo al interior de algunas casas increíbles con habitaciones tipo cueva, techos de goma, paredes móviles y otras casas increíbles de todo el mundo.</desc>
-    <episode-num>S3 E14</episode-num>
-    <icon src="https://iptv-epg.org/images/tAkTo8OkazWFV8yr4ve58j_b_pJ_fUYSQtfsTNSkj8wkmWFH4inwXPB6RdirtQK105vZKQqFUEi8XoHxLapPpv1xAP2X_stl-R48m_lpp78hzLQHgFwG6t7WYrMe-W5Md22qknzCiI7xLftJQWdCqaz_8iAKrMm-" />
-    <title lang="es">Hogares increíbles</title>
-    <title lang="en">Extreme Homes</title>
   </programme>
   <programme start="20261128014000 +0000" stop="20261128053000 +0000" channel="Canal13.cl">
     <title>Qué dice Chile - Prime</title>
@@ -18693,14 +18661,6 @@ Eche un vistazo al interior de algunas casas increíbles con habitaciones tipo c
     <episode-num system="onscreen">S18 E9</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/southpark.jpg" />
   </programme>
-  <programme start="20261128022200 +0000" stop="20261128024400 +0000" channel="HGTV.ar">
-    <desc lang="es">S3 E14 — Casas hermosas en las montañas de Georgia del Norte
-Una pareja busca una casa en Blue Ridge, Georgia, un lugar del que se enamoraron. Después de haber ido de vacaciones para conocer mejor la región, ahora la pareja quiere asentarse permanentemente allá.</desc>
-    <episode-num>S3 E14</episode-num>
-    <icon src="https://iptv-epg.org/images/4tGVvmbdceUgj1KpTJAc1r7sGKsfLh9WxzaEW5XZtdPyb0ymgdrSGowmpzOzBhtLRzUIhXq50fvYKtWU1c-5_YXd8rFEO6W3bQf4wVyuZB4yEvRKgNHHhgrMmU-srPnrq5-qZ9MTkPWEe-FzN74HZq-7TfZV7rw8-51TEhzMhzctH2Wm1lJ15yNn7eWC5RXQRAdsKd0MlCVE7QpjDAncom8" />
-    <title lang="es">Nuestro hogar en la montaña</title>
-    <title lang="en">Mountain Life</title>
-  </programme>
   <programme start="20261128022300 +0000" stop="20261128031000 +0000" channel="DiscoveryTurbo.cl">
     <title>Alto octanaje en Las Vegas • Stevel Darneval</title>
     <sub-title>Stevel Darneval</sub-title>
@@ -19127,14 +19087,6 @@ Una pareja busca una casa en Blue Ridge, Georgia, un lugar del que se enamoraron
     <country>EE. UU</country>
     <episode-num system="onscreen">S1E26</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospequenoslooneytunes.jpg" />
-  </programme>
-  <programme start="20261128024400 +0000" stop="20261128030700 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E4 — Una casa de retiro en Pensilvania
-Una pareja de emprendedores con horarios agitados está lista para encontrar un refugio en la montaña en Jim Thorpe, Pensilvania, para poder desconectarse. Buscan una casa con privacidad y espacio para amigos y familiares.</desc>
-    <episode-num>S1 E4</episode-num>
-    <icon src="https://iptv-epg.org/images/9mc1eXv8TaMdNK9oZwwkqkhxjaRnnnpsUo9riB835OC-JIIeSit2inCI3l08zv0yLB5pcoogf0aSKpnPC2cqHHaF2rmuTAXksFoDuLiCFk4c0gQS8sRUFnfC0blLz2gb6cZSuvg7A2KI8ggBjmwaAGWfJ0f8LxOp-itpwsHRcAW-nMfcvbYDt6De5caTbG8" />
-    <title lang="es">Nuestro hogar en la montaña</title>
-    <title lang="en">Mountain Life</title>
   </programme>
   <programme start="20261128024500 +0000" stop="20261128030000 +0000" channel="CartoonNetwork.cl">
     <title>Submarine Jim • Querido diario</title>
@@ -19799,15 +19751,15 @@ Una pareja de emprendedores con horarios agitados está lista para encontrar un 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128030000 +0000" stop="20261128060000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128030000 +0000" stop="20261128060000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128030000 +0000" stop="20261128060000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128030100 +0000" stop="20261128031100 +0000" channel="Tooncast.cl">
     <title>Los pequeños Looney Tunes • Mother's Day Madness</title>
@@ -19918,14 +19870,6 @@ Una pareja de emprendedores con horarios agitados está lista para encontrar un 
       <value>TV14</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/csimiami.jpg" />
-  </programme>
-  <programme start="20261128030700 +0000" stop="20261128035200 +0000" channel="HGTV.ar">
-    <desc lang="es">S3 E2 — Disfrutando las estaciones en el parque Adirondack
-Una pareja de Brooklyn busca una casa de vacaciones en la región del parque Adirondack en Nueva York. Les encanta el atractivo multiestacional de la zona, pero muchas de las propiedades dentro de su presupuesto necesitan renovaciones.</desc>
-    <episode-num>S3 E2</episode-num>
-    <icon src="https://iptv-epg.org/images/MDi6BdFeFeAjrlJnbPb1HQeQOf2nRLF1APxN-clUWaGgWGaKYoKsPsGB9RkXllTknXQeU8spxO-eCuV-DVL3Fqs_MPbQ-je__Gww2w6mpvZjO9PzZSbmgWSTUvfB05Bp8Zf8BGuu7taFfd81VLHc2Gtg2I6fHQ8fIDohslbt_JDysnLMrzW-y09UNnyLrTZcPnrZCNQunWAvLwZxD8v08wxPBHoXgEUqV2jmjg" />
-    <title lang="es">Nuestro hogar frente al lago: renovación</title>
-    <title lang="en">Lakefront Bargain Hunt Renovation</title>
   </programme>
   <programme start="20261128030800 +0000" stop="20261128043800 +0000" channel="HBOXtreme.cl">
     <title>Tiburón de guerra</title>
@@ -21068,14 +21012,6 @@ Una pareja de Brooklyn busca una casa de vacaciones en la región del parque Adi
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg" />
   </programme>
-  <programme start="20261128035200 +0000" stop="20261128041400 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E14 — Una casa de montaña en Oregón
-Una familia de tres ama las actividades de montaña cerca de su casa en Portland, Oregón y están listos para buscar una casa de vacaciones en Government Camp, Oregón. Esperan encontrar un lugar dentro de su presupuesto de $700,000.</desc>
-    <episode-num>S1 E14</episode-num>
-    <icon src="https://iptv-epg.org/images/OkQ4C4uXsWt1_9PsfQ_SYqoYrEabEANHm-L3bdXKlS_gR5e4ieYZyTofpXyyXjsN5KMeif1IjGbCJ9qa2GjLVrohbtty1HYRqByBQSdPnyA9hnIn8coNzVMVzjVgAG0WuMq94dzgBV7d8cD4KQ2Ni0xN4ibLe6RXyIwv58FDJacuh7R4xuJRyLd8tQ" />
-    <title lang="es">Nuestro hogar en la montaña</title>
-    <title lang="en">Mountain Life</title>
-  </programme>
   <programme start="20261128035300 +0000" stop="20261128041800 +0000" channel="DisneyJunior.cl">
     <title>La maravillosa pastelería de Alicia • Un caballero para recordar / Margaritas rugientes</title>
     <sub-title>Un caballero para recordar / Margaritas rugientes</sub-title>
@@ -21704,14 +21640,6 @@ Una familia de tres ama las actividades de montaña cerca de su casa en Portland
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0707_fallback.jpg" />
   </programme>
-  <programme start="20261128041400 +0000" stop="20261128043700 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E14 — Gabriel Landeskog busca una casa en Denver
-El jugador Gabriel Landeskog está buscando una propiedad de alquiler de lujo en el centro de Denver para la temporada de hockey. Mientras tanto, el equipo Abrams viaja a San Diego para evaluar el valor del patrimonio del jugador Bret Boone.</desc>
-    <episode-num>S1 E14</episode-num>
-    <icon src="https://iptv-epg.org/images/d6HLIGtfkB-40HuOwGshr3HWzk03RIWmc8qDWNUSskBPmTj84Rh40mgP6YOo-zXSnhU4dyWwgwa7WB5sXkSJIfYW-g26u6jCEluiOMzxnmJx2GMB6otFlsFOYOl8QjTVGeqUQ5L5v4b_3wAhmqTf26o5w0iiGcj1nDMaF1fkP-TWfkpOorSJ7DveJCGnAw" />
-    <title lang="es">Negocios en juego</title>
-    <title lang="en">Scoring the Deal</title>
-  </programme>
   <programme start="20261128041500 +0000" stop="20261128044000 +0000" channel="Nick.cl">
     <title>Sam &amp; Cat • #ElDíadeYey</title>
     <sub-title>#ElDíadeYey</sub-title>
@@ -22298,14 +22226,6 @@ El jugador Gabriel Landeskog está buscando una propiedad de alquiler de lujo en
       <value>G</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0705_fallback.jpg" />
-  </programme>
-  <programme start="20261128043700 +0000" stop="20261128052000 +0000" channel="HGTV.ar">
-    <desc lang="es">S7 E8 — De yurtas a habitaciones fantásticas
-El último desafío antes de la final, los diseñadores transforman yurtas en habitaciones fantásticas.</desc>
-    <episode-num>S7 E8</episode-num>
-    <icon src="https://iptv-epg.org/images/VlHMcHgzDrgBOICne3MZS1m0eObbRyfhhhJIvW1-8SOB_xTdu0_hQKPDmND9fRiY5n694U_j8OFIdYK1RZ1d4lmWnqhSsYV335f93WFM5rM8OvzicH327Qr6FeN07PtjEt_n4OwMiAe2uujnfwydKlb02GZiUqBRqj2ut5MeSVByFixllY5JB3xXXVRe5RNIZeT3F9SczDgg" />
-    <title lang="es">La búsqueda del diseñador estrella</title>
-    <title lang="en">HGTV Design Star</title>
   </programme>
   <programme start="20261128043700 +0000" stop="20261128044900 +0000" channel="DiscoveryKids.cl">
     <title>Topo Gigio • El tesoro más grande del mundo</title>
@@ -23484,14 +23404,6 @@ El último desafío antes de la final, los diseñadores transforman yurtas en ha
       <value>7.1</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
-  </programme>
-  <programme start="20261128052000 +0000" stop="20261128060400 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E2 — Encontrar la paz en Pawling
-Una mujer soltera busca su primera casa para estar más cerca de su familia en Pawling, Nueva York. Davina y Kristin tienen algunas opciones y buscan usar todos los trucos de renovación para crear el palacio que siempre ha soñado.</desc>
-    <episode-num>S1 E2</episode-num>
-    <icon src="https://iptv-epg.org/images/5yMbBm8WFUIBZRSub1aNBotiVQ-_xnjljiIhv6kGFY6SP2gsgmrU_YMq3Fo5gxYBLBSQaSYGiw2OtUnn-WDVdV_OttA8ty0r3hfocVEMvsn6QTJp0guSDFd5Sj4pGLURvAx6qG3eDbglJl_u3g0zf2XBhn31gr0RX_IbQqjqXtr_wjCtFA8" />
-    <title lang="es">Mi casa en los suburbios</title>
-    <title lang="en">Small Town Potential</title>
   </programme>
   <programme start="20261128052000 +0000" stop="20261128061000 +0000" channel="UniversalCrime.cl">
     <title>The Real Murders of Atlanta • Matanza en el campo</title>
@@ -24729,23 +24641,15 @@ Una mujer soltera busca su primera casa para estar más cerca de su familia en P
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128060000 +0000" stop="20261128090000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128060000 +0000" stop="20261128090000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128060400 +0000" stop="20261128064800 +0000" channel="HGTV.ar">
-    <desc lang="es">S5 E2 — Rompecabezas, burbuja, agujas
-Esta increíble variedad de casas de todo el mundo incluye una casa de California inspirada en un avión espía, una residencia de estilo origami japonés en Irlanda y una cabaña de madera en Dinamarca que parece un rompecabezas gigante.</desc>
-    <episode-num>S5 E2</episode-num>
-    <icon src="https://iptv-epg.org/images/f-QzuBqaHDGazYpwPuct5n0pYdnVvmKpJHp_akxkgppxyZrXZVF007EWLpRmM2ghngGMekINSVhgqI6BLBYYZiY3etnLc_sT7MnUsIyO73sQPzr86q2TtokPT9sjE4E7Hd8NRlh7Vg_9GlGlb_DLZWOGypqk4nEughIEfp0GZkw" />
-    <title lang="es">Hogares increíbles</title>
-    <title lang="en">Extreme Homes</title>
+  <programme start="20261128060000 +0000" stop="20261128090000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128060400 +0000" stop="20261128074900 +0000" channel="SONYMOVIES.uy">
     <title>The Kid Detective</title>
@@ -25805,14 +25709,6 @@ Esta increíble variedad de casas de todo el mundo incluye una casa de Californi
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heroesyhermanos.jpg" />
   </programme>
-  <programme start="20261128064800 +0000" stop="20261128071000 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E7 — Una casa en Nueva Inglaterra para Kyle Arrington
-Kyle Arrington, defensor lateral de los New England Patriots, busca una casa para su familia en crecimiento.</desc>
-    <episode-num>S1 E7</episode-num>
-    <icon src="https://iptv-epg.org/images/StS3X6cROfd9wB6a15F5pV1liWyQ8z2VnwC59VSCYqiHYywOGNHCtKflO1Hb-lYr3pQdbpx8PsyuilhYIZiS9vO2bdChsBgs4um96GjjmBjmkFY2fT_lxwRAyIxmiDGyRtLILvpSwdQI8CFWaXSGQmZm7-JPLDt3S2PVLRGdVPePPZpaBhNNDGfQ0uRURXywVkHmuw" />
-    <title lang="es">Negocios en juego</title>
-    <title lang="en">Scoring the Deal</title>
-  </programme>
   <programme start="20261128064800 +0000" stop="20261128071100 +0000" channel="DisneyChannel.cl">
     <title>Los hechiceros de Waverly Place • Mi tutora, tutora</title>
     <sub-title>Mi tutora, tutora</sub-title>
@@ -26529,14 +26425,6 @@ Kyle Arrington, defensor lateral de los New England Patriots, busca una casa par
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmenu.jpg" />
   </programme>
-  <programme start="20261128071000 +0000" stop="20261128073200 +0000" channel="HGTV.ar">
-    <desc lang="es">S8 E2 — Habitaciones principales en Washington
-El diseñador Vern Yip y un agente de bienes raíces local analizan tres renovaciones de habitaciones principales de $115,000 en Washington, DC.</desc>
-    <episode-num>S8 E2</episode-num>
-    <icon src="https://iptv-epg.org/images/f0sPm-CJu7bhEZW7SPkhXl1pLzHueIOuDLjO5GilJ1R7JCy33A33yzMY2cyN-3XSPK8wkWQ92qvz8C_CJveI_kJmRIDqpgU-XIYWEH3mj1LHebu_O3yJoZHmIkUPQ4vcP9Nj8lSiFPSarTnV4SpB7nTdz2MgYnlZA3Ln_IosZ33ivDNXG7c-PantEw" />
-    <title lang="es">La mejor inversión</title>
-    <title lang="en">Bang for Your Buck</title>
-  </programme>
   <programme start="20261128071000 +0000" stop="20261128072000 +0000" channel="CartoonNetwork.cl">
     <title>El increíble mundo de Gumball • El beso</title>
     <sub-title>El beso</sub-title>
@@ -27187,14 +27075,6 @@ El diseñador Vern Yip y un agente de bienes raíces local analizan tres renovac
     <country>EE. UU</country>
     <episode-num system="onscreen">S7 E23</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frasier.jpg" />
-  </programme>
-  <programme start="20261128073200 +0000" stop="20261128081600 +0000" channel="HGTV.ar">
-    <desc lang="es">S1 E6 — ¿Misión imposible?
-Con el tiempo agotándose, EJ, Jason, Dani y Jon deben decidir si terminar el desafío o irse a casa. Además, EJ y Jason buscan mejorar su casa para venderla mientras que Dani y Jon presionan para vender su casa rápido.</desc>
-    <episode-num>S1 E6</episode-num>
-    <icon src="https://iptv-epg.org/images/N1_p0sHsIgiTLf8T7TTJdI2e90-g0FF0asr4GKZEF1TewuIcy_w29fuwoP-mbqaZgluy-TMWBgiBYGLwOikoxLRINt9wA4BL4K94UgrEheYP1c18-0OXV71Oh6Sqx19ZzEwF5uqkrg1Y0eZLTWSgrD-cYHV-" />
-    <title lang="es">De mil a un millón</title>
-    <title lang="en">Flip to a Million</title>
   </programme>
   <programme start="20261128073300 +0000" stop="20261128075600 +0000" channel="DisneyChannel.cl">
     <title>Los vecinos Green • Barry Cuda / Un merecido descanso</title>
@@ -28325,9 +28205,6 @@ Con el tiempo agotándose, EJ, Jason, Dani y Jon deben decidir si terminar el de
     <country>EE. UU</country>
     <episode-num system="onscreen">S5E11</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0701_fallback.jpg" />
-  </programme>
-  <programme start="20261128081500 +0000" stop="20261128161500 +0000" channel="24Horas.cl">
-    <title lang="es">24 Horas a la Hora</title>
   </programme>
   <programme start="20261128081600 +0000" stop="20261128090000 +0000" channel="HGTV.ar">
     <desc lang="es">S1 E2 — Encontrar la paz en Pawling
@@ -29834,15 +29711,15 @@ Una joven pareja deja atrás la costa de California por una vida de montaña en 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128120000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128090000 +0000" stop="20261128120000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128090000 +0000" stop="20261128120000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128090200 +0000" stop="20261128110000 +0000" channel="Cinemax.cl">
     <title>Encubrimiento</title>
@@ -35028,15 +34905,15 @@ Esta variedad de casas de todo el mundo incluye la pesadilla de un intruso de Ho
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128120000 +0000" stop="20261128150000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128120000 +0000" stop="20261128150000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128120000 +0000" stop="20261128150000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128120300 +0000" stop="20261128133700 +0000" channel="TNT.cl">
     <title>Shrek</title>
@@ -39992,15 +39869,15 @@ El jardín de ensueño de una pareja vino con una casa adjunta que es una pesadi
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128150000 +0000" stop="20261128180000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128150000 +0000" stop="20261128180000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128150000 +0000" stop="20261128180000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128150100 +0000" stop="20261128151200 +0000" channel="Tooncast.cl">
     <title>Los pequeños Looney Tunes • Take Us Out to the Ballgame</title>
@@ -44168,15 +44045,15 @@ Una pareja decide dejar atrás su antigua vida para criar a su hija cerca de la 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128180000 +0000" stop="20261128210000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128180000 +0000" stop="20261128210000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128180000 +0000" stop="20261128210000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261128180100 +0000" stop="20261128180200 +0000" channel="DisneyJunior.cl">
     <title>Pequeñas historias de Bluey • Remolino</title>
@@ -48711,15 +48588,15 @@ Una pareja de Carolina del Norte quiere encontrar un segundo hogar en Treasure C
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261128210000 +0000" stop="20261129000000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261128210000 +0000" stop="20261129000000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261128210000 +0000" stop="20261129000000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme channel="ENTComedy.cl" start="20261128210200 +0000" stop="20261128224000 +0000">
     <title lang="es">La tierra perdida</title>
@@ -49894,11 +49771,6 @@ Una pareja se enamoró de la sensación nostálgica de su hogar, pero la combina
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/furiosadelasagamadmax.jpg" />
   </programme>
-  <programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="CNNChile.cl">
     <title>Aquí se debate</title>
     <desc>Repetición ║ Espacio donde se abordan las principales ideas de los candidatos que buscan escribir la nueva Constitución del país.</desc>
@@ -50927,20 +50799,6 @@ Los diseñadores desconocidos esperan catapultarse a lo grande ganando su propio
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/navidaddeguardia.jpg" />
   </programme>
-  <programme channel="DramasCoreanos.cl" start="20261128224600 +0000" stop="20261129000100 +0000">
-    <title>When a Man Falls in Loves</title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="pluto">65b2a1a8ecf2e500131d44da</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>El amor es un viaje polifacético, que ofrece calidez y superación, pero también conlleva celos e inseguridades. Incontrolable e imprevisible, moldea nuestro crecimiento y madurez.</desc>
-    <icon src="https://images.pluto.tv/series/65a6d398478df60013232c01/tile_1769466961483.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">65a6d398478df60013232c01</series-id>
-    <sub-title>How do you feel about Roy Jang?</sub-title>
-    <category>Dramedy</category>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme>
   <programme channel="ENTChannel.cl" start="20261128224800 +0000" stop="20261129010600 +0000">
     <title lang="es">Star Wars: El ascenso de Skywalker</title>
   </programme>
@@ -51195,21 +51053,6 @@ Los diseñadores desconocidos esperan catapultarse a lo grande ganando su propio
       <value>R</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/camprock3.jpg" />
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129000000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129000000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129000000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261128230000 +0000" stop="20261129000000 +0000" channel="LaRed.cl">
     <title>Starsky &amp; Hutch</title>
@@ -51865,20 +51708,6 @@ Los diseñadores desconocidos esperan catapultarse a lo grande ganando su propio
     <country>EE. UU</country>
     <episode-num system="onscreen">S2E6</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/suits.jpg" />
-  </programme>
-  <programme channel="DramasCoreanosTeen.cl" start="20261128232300 +0000" stop="20261129003200 +0000">
-    <title>I'm not a Robot</title>
-    <episode-num system="onscreen">S01E16</episode-num>
-    <episode-num system="pluto">659454d3b2cbaf00135ad4d2</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Kim Min-gyu, máximo accionista de la mayor empresa financiera del país, no puede salir con ninguna chica porque es alérgico al contacto humano. Un día, un robot llamado "Aji 3" llega a su casa. Pero él no tiene idea de que Aji 3 no es un robot.</desc>
-    <icon src="https://images.pluto.tv/series/659454cbb2cbaf00135ad2d0/tile_1769466961421.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">659454cbb2cbaf00135ad2d0</series-id>
-    <sub-title>Somehow, it feels like it'll be okay. Right now.</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
   </programme>
   <programme start="20261128232400 +0000" stop="20261129000900 +0000" channel="HGTV.ar">
     <desc lang="es">S1 E5 — La que tiene doble escalera
@@ -52801,21 +52630,6 @@ El equipo se prepara para un gran trabajo de dos casas en diferentes estados de 
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sinescape.jpg" />
   </programme>
-  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="LaRed.cl">
     <title>Miami Vice</title>
     <desc>James 'Sonny' Crockett vive en un velero junto con su mascota, un cocodrilo llamado 'Elvis', y Tubbs, un antiguo policía de Nueva York, no se separa de su escopeta de cañones recortados. Ambos se enfrentan a los bajos fondos de Florida e intentan encontrar a los asesinos del hermano de Tubbs.</desc>
@@ -53063,29 +52877,15 @@ El equipo se prepara para un gran trabajo de dos casas en diferentes estados de 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129000000 +0000" stop="20261129030000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129000000 +0000" stop="20261129030000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme channel="DramasCoreanos.cl" start="20261129000100 +0000" stop="20261129011700 +0000">
-    <title>When a Man Falls in Loves</title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="pluto">65b2a1b9ecf2e500131d496d</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>El amor es un viaje polifacético, que ofrece calidez y superación, pero también conlleva celos e inseguridades. Incontrolable e imprevisible, moldea nuestro crecimiento y madurez.</desc>
-    <icon src="https://images.pluto.tv/series/65a6d398478df60013232c01/tile_1769466961483.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">65a6d398478df60013232c01</series-id>
-    <sub-title>I feel strangely hurt...</sub-title>
-    <category>Dramedy</category>
-    <category>Drama</category>
-    <category>Series</category>
+  <programme start="20261129000000 +0000" stop="20261129030000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129000200 +0000" stop="20261129000900 +0000" channel="Tooncast.cl">
     <title>Hi Hi Puffy AmiYumi • El club de fans</title>
@@ -54002,20 +53802,6 @@ Una pareja se enamoró de la sensación nostálgica de su hogar, pero la combina
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/therealmurdersofatlanta.jpg" />
   </programme>
-  <programme channel="DramasCoreanosTeen.cl" start="20261129003200 +0000" stop="20261129014700 +0000">
-    <title>Shopping King Louie</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">65ae95395884b4001367f5b9</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
-    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
-    <sub-title>It's crazy!!</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
-  </programme>
   <programme start="20261129003200 +0000" stop="20261129010100 +0000" channel="DisneyJunior.cl">
     <title>Puppy Dog Pals • Cachorros en la naturaleza / Los cachorros del sol</title>
     <sub-title>Cachorros en la naturaleza / Los cachorros del sol</sub-title>
@@ -54631,21 +54417,6 @@ John y Anthony se dirigen a Lafayatte, Nueva Jersey, para renovar la cocina de 1
       <value>TE</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasaventurasdedogman.jpg" />
-  </programme>
-  <programme start="20261129010000 +0000" stop="20261129020000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129010000 +0000" stop="20261129020000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129010000 +0000" stop="20261129020000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261129010000 +0000" stop="20261129030000 +0000" channel="LaRed.cl">
     <title>Concierto año nuevo 2022</title>
@@ -55429,20 +55200,6 @@ Vern Yip y un agente de bienes raíces local analizan tres renovaciones de $80,0
     <icon src="https://iptv-epg.org/images/ZrMgieRFdSdzJELTEeJscTz29D22ag1oi1QIlsVXl9z0PvEm83xQ-nmPxTEvAZeNFtfQCLoxUVjXOph-VTK8XETbpZTXmqdzgJms6r2yCG9aDNuPefsDRdg4DZT9mYHmjYqSQtbqPK2HQ5YlldwUTH7TkEXhGzIVe7aPjfyB" />
     <title lang="es">La mejor inversión</title>
     <title lang="en">Bang for Your Buck</title>
-  </programme>
-  <programme channel="DramasCoreanos.cl" start="20261129011700 +0000" stop="20261129022600 +0000">
-    <title>Oh My Venus LATAM</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">6241c399ff21e500131ebb35</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ju-eun, una vez la "Venus" de su escuela secundaria y ahora una abogada con sobrepeso, y Young-ho, un entrenador famoso atrapado en medio de un escándalo, se encuentran en un agitado viaje en avión a Corea.</desc>
-    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">623df67e7936240013148790</series-id>
-    <sub-title>Episodio 1</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
   </programme>
   <programme start="20261129011700 +0000" stop="20261129014000 +0000" channel="DiscoveryKids.cl">
     <title>100% lobo: la leyenda del anillo lunar • La perezosa</title>
@@ -56482,20 +56239,6 @@ Casas construidas como peceras y colmenas o alrededor de pianos y árboles.</des
     <episode-num system="onscreen">S1E13</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0308_fallback.jpg" />
   </programme>
-  <programme channel="DramasCoreanosTeen.cl" start="20261129014700 +0000" stop="20261129030200 +0000">
-    <title>Shopping King Louie</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">65ae9ad9b65b8700133520da</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
-    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
-    <sub-title>Bok Shil, don't leave me, please!!</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
-  </programme>
   <programme start="20261129014700 +0000" stop="20261129023400 +0000" channel="DiscoveryHomeAndHealth.cl">
     <title>Un chef de otro nivel, con Gordon Ramsay • El torneo de temporada</title>
     <sub-title>El torneo de temporada</sub-title>
@@ -56749,21 +56492,6 @@ Casas construidas como peceras y colmenas o alrededor de pianos y árboles.</des
     <country>EE. UU</country>
     <episode-num system="onscreen">S2E32</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasmaravillosasdesventurasdeflapjack.jpg" />
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129030000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129030000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129030000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261129020000 +0000" stop="20261129023000 +0000" channel="CNNChile.cl">
     <title>Última mirada</title>
@@ -57683,20 +57411,6 @@ Unos recién casados unen sus familias y buscan un lugar, para que los niños cr
     <episode-num system="onscreen">S4E9</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/theexes.jpg" />
   </programme>
-  <programme channel="DramasCoreanos.cl" start="20261129022600 +0000" stop="20261129033500 +0000">
-    <title>Oh My Venus LATAM</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">623df6ac7936240013148e62</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Young-ho sigue salvando a Ju-eun de situaciones embarazosas. El nuevo compañero de trabajo de Ju-eun es un vieja amiga ... pero también la nueva novia de Woo-shik.</desc>
-    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">623df67e7936240013148790</series-id>
-    <sub-title>Episodio 2</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
-  </programme>
   <programme start="20261129022900 +0000" stop="20261129025800 +0000" channel="DisneyChannel.cl">
     <title>Secretos en Sulphur Springs • Hora de cerrar</title>
     <sub-title>Hora de cerrar</sub-title>
@@ -58512,21 +58226,6 @@ Una pareja activa de recién casados busca el hogar perfecto donde echar raíces
     <country>EE. UU</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/absolutamentefabulosas.jpg" />
   </programme>
-  <programme start="20261129030000 +0000" stop="20261129040000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129030000 +0000" stop="20261129040000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129030000 +0000" stop="20261129040000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261129030000 +0000" stop="20261129033000 +0000" channel="LaRed.cl">
     <title>Pare de sufrir</title>
     <desc>Segmento conducido por pastores brasileños y argentinos que muestran testimonios de los adherentes a la Iglesia Universal del Reino de Dios.</desc>
@@ -58910,15 +58609,15 @@ Una pareja activa de recién casados busca el hogar perfecto donde echar raíces
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129030000 +0000" stop="20261129060000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129030000 +0000" stop="20261129060000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129030000 +0000" stop="20261129060000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129030100 +0000" stop="20261129033000 +0000" channel="DisneyJunior.cl">
     <title>La casa de Mickey Mouse+ • Buscando la calceta de Goofy</title>
@@ -58948,20 +58647,6 @@ Una pareja activa de recién casados busca el hogar perfecto donde echar raíces
       <value>TVY</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg" />
-  </programme>
-  <programme channel="DramasCoreanosTeen.cl" start="20261129030200 +0000" stop="20261129041700 +0000">
-    <title>Shopping King Louie</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">65ae9c41d22ce50014912452</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
-    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
-    <sub-title>Who am I? What kind of person was I?</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
   </programme>
   <programme start="20261129030200 +0000" stop="20261129044400 +0000" channel="WarnerChannel.cl">
     <title>Vista por última vez</title>
@@ -59495,20 +59180,6 @@ Una pareja activa de recién casados busca el hogar perfecto donde echar raíces
     <country>EE. UU</country>
     <episode-num system="onscreen">S1 E4</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0842_fallback.jpg" />
-  </programme>
-  <programme channel="DramasCoreanos.cl" start="20261129033500 +0000" stop="20261129044700 +0000">
-    <title>Oh My Venus LATAM</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">623df68379362400131487e6</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ju-eun comienza a entrenar bajo Ji-woong, llevado a creer que él es John Kim. Young-ho encontrarse preocupante por Ju-eun.</desc>
-    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">623df67e7936240013148790</series-id>
-    <sub-title>El peso del Amor E3</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
   </programme>
   <programme start="20261129033500 +0000" stop="20261129040000 +0000" channel="ComedyCentral.cl">
     <title>South Park • Chicos góticos 3: el origen de los pretenciosos</title>
@@ -60219,21 +59890,6 @@ Una familia activa de cuatro integrantes busca la casa que mejor refleje el esti
     <episode-num system="onscreen">S1 E15</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/scoobydoodondeestas.jpg" />
   </programme>
-  <programme start="20261129040000 +0000" stop="20261129050000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129040000 +0000" stop="20261129050000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129040000 +0000" stop="20261129050000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261129040000 +0000" stop="20261129041000 +0000" channel="CartoonNetwork.cl">
     <title>Hora de aventura • Gran extrañeza</title>
     <sub-title>Gran extrañeza</sub-title>
@@ -60813,20 +60469,6 @@ El jugador de fútbol Cato June le pide a Jason que encuentre un lujoso apartame
     <country>EE. UU</country>
     <episode-num system="onscreen">S1 E5</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0842_fallback.jpg" />
-  </programme>
-  <programme channel="DramasCoreanosTeen.cl" start="20261129041700 +0000" stop="20261129053200 +0000">
-    <title>Shopping King Louie</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">65ae95405884b4001367f79a</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
-    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
-    <sub-title>Ridiculously good-looking!</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
   </programme>
   <programme start="20261129041700 +0000" stop="20261129060200 +0000" channel="HBOFamily.cl">
     <title>Una película de Minecraft</title>
@@ -61637,20 +61279,6 @@ Dos diseñadores deben hacer un piloto de un programa de TV, para demostrar sus 
     <episode-num system="onscreen">S15 E11</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/southpark.jpg" />
   </programme>
-  <programme channel="DramasCoreanos.cl" start="20261129044700 +0000" stop="20261129055600 +0000">
-    <title>Oh My Venus LATAM</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">623df685793624001314884a</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ju-eun se enferma y Young-ho se siente culpable por hacer que ella se trabaje demasiado para que renuncie a su entrenamiento, por lo que decide revelar su identidad como John Kim y ayudarla a perder peso de la manera correcta.</desc>
-    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">623df67e7936240013148790</series-id>
-    <sub-title>Episodio 4</sub-title>
-    <category>Series</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
-  </programme>
   <programme start="20261129045000 +0000" stop="20261129050000 +0000" channel="CartoonNetwork.cl">
     <title>Hora de aventura • Shh, silencio</title>
     <sub-title>Shh, silencio</sub-title>
@@ -61712,21 +61340,6 @@ Dos diseñadores deben hacer un piloto de un programa de TV, para demostrar sus 
       <value>7.2</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmenu.jpg" />
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="FOODNETWORK.uy">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="Canal13.cl">
     <title>Only Comparini</title>
@@ -62870,8 +62483,8 @@ Una pareja decide dejar atrás su antigua vida para criar a su hija cerca de la 
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>Are we living together?</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129053200 +0000" stop="20261129055900 +0000" channel="Tooncast.cl">
     <title>Don Gato y su pandilla • La tormenta de multas</title>
@@ -63365,8 +62978,8 @@ Una pareja decide dejar atrás su antigua vida para criar a su hija cerca de la 
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 5</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129055600 +0000" stop="20261129064200 +0000" channel="InvestigationDiscovery.cl">
     <title>911: ¿Llamó el asesino? • Por amor o mentiras</title>
@@ -63502,17 +63115,7 @@ Una pareja decide dejar atrás su antigua vida para criar a su hija cerca de la 
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospicapiedra.jpg" />
   </programme>
-  <programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="24Horas.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="DIRECTVSports.cl">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="FOODNETWORK.uy">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
@@ -63687,15 +63290,15 @@ Una pareja decide dejar atrás su antigua vida para criar a su hija cerca de la 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129060200 +0000" stop="20261129062600 +0000" channel="DisneyChannel.cl">
     <title>Jessie • Excusado de muñecas</title>
@@ -64960,8 +64563,8 @@ Una cabaña de tablillas en Nueva York, un bloque de apartamentos danés donde l
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>It's okay... I'll protect you...</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129064800 +0000" stop="20261129071000 +0000" channel="HGTV.ar">
     <desc lang="es">S1 E8 — Un condominio para EJ Manuel
@@ -65613,8 +65216,8 @@ El equipo ayuda al jugador EJ Manuel a encontrar una casa en Buffalo, Nueva York
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 6</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129070500 +0000" stop="20261129075200 +0000" channel="DiscoveryTurbo.cl">
     <title>El dúo mecánico • Escape al zoológico</title>
@@ -67213,8 +66816,8 @@ Dos parejas que cambian de casa se mudan a una nueva ciudad para un experimento 
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>Louis, I'm sure!!</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129080500 +0000" stop="20261129082000 +0000" channel="Nick.cl">
     <title>Spongebob Squarepants • Galleta y fortuna</title>
@@ -67477,8 +67080,8 @@ Dos parejas que cambian de casa se mudan a una nueva ciudad para un experimento 
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 7</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129081400 +0000" stop="20261129090000 +0000" channel="InvestigationDiscovery.cl">
     <title>La casa del mal • Era como mirar un demonio</title>
@@ -69100,15 +68703,15 @@ Una pareja deja atrás la estresante vida de la ciudad para disfrutar de vistas 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261129120000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129090000 +0000" stop="20261129120000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129120000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129090500 +0000" stop="20261129093000 +0000" channel="Nick.cl">
     <title>Danger Force • La boda del trentenio</title>
@@ -69378,8 +68981,8 @@ Una pareja deja atrás la estresante vida de la ciudad para disfrutar de vistas 
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>Bok Shil... I only have Bok Shil...</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129091900 +0000" stop="20261129094300 +0000" channel="DisneyChannel.cl">
     <title>Phineas y Ferb • La agente T / El traje de Candace</title>
@@ -69523,8 +69126,8 @@ El diseñador, Vern Yip, junto a un agente de bienes raíces local, recorren tre
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 8</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129092400 +0000" stop="20261129095000 +0000" channel="Tooncast.cl">
     <title>Mansión Foster para amigos imaginarios • La guerra de las bromas</title>
@@ -71626,8 +71229,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 9</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme channel="DramasCoreanosTeen.cl" start="20261129103300 +0000" stop="20261129114800 +0000">
     <title>Shopping King Louie</title>
@@ -71640,8 +71243,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>Louis is... alive!</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129103300 +0000" stop="20261129110000 +0000" channel="History2.cl1">
     <title>Boys Toys • So Cal</title>
@@ -73444,8 +73047,8 @@ Esta variedad de casas de todo el mundo incluye una casa que causa sensación en
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 10</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129114400 +0000" stop="20261129115800 +0000" channel="Tooncast.cl">
     <title>Mi compañero de clase es un mono • Los dos Jakes</title>
@@ -73613,8 +73216,8 @@ Esta variedad de casas de todo el mundo incluye una casa que causa sensación en
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>I like Bok Shil.</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129114800 +0000" stop="20261129120000 +0000" channel="CartoonNetwork.cl">
     <title>Los Jóvenes Titanes en acción • La burla</title>
@@ -74299,15 +73902,15 @@ Esta variedad de casas de todo el mundo incluye una casa que causa sensación en
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261129150000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129120000 +0000" stop="20261129150000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129150000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129120100 +0000" stop="20261129135100 +0000" channel="FX.cl">
     <title>Sin rodeos</title>
@@ -75311,8 +74914,8 @@ Una joven pareja deja atrás la costa de California por una vida de montaña en 
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 11</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129125300 +0000" stop="20261129145100 +0000" channel="Golden.cl">
     <title>Un jefe en pañales 2: Negocios de familia</title>
@@ -75730,8 +75333,8 @@ Los renovadores Dani y Jon superan un problema gigante en su primera renovación
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>I want to go back to Doronmet Village...</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129130300 +0000" stop="20261129135600 +0000" channel="TNTSeries.cl">
     <title>CSI: Miami • Dude, Where's My Groom?</title>
@@ -76962,8 +76565,8 @@ El último desafío antes de la final, los diseñadores transforman yurtas en ha
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 12</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="LaRed.cl">
     <title>Plaza Sésamo</title>
@@ -77569,8 +77172,8 @@ El último desafío antes de la final, los diseñadores transforman yurtas en ha
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>Who are you...?</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129141500 +0000" stop="20261129163000 +0000" channel="TVN.cl">
     <title>Por confirmar</title>
@@ -78899,15 +78502,15 @@ Después de años de trabajar juntos, una pareja está desesperada por encontrar
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129180000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129150000 +0000" stop="20261129180000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129150000 +0000" stop="20261129180000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129150200 +0000" stop="20261129152700 +0000" channel="DiscoveryKids.cl">
     <title>Mini Beat Power Rockers • El día de las profesiones / Conga refrescante / El regreso de Babythoven / Atrapados en una</title>
@@ -79095,8 +78698,8 @@ Después de años de trabajar juntos, una pareja está desesperada por encontrar
     <series-id system="pluto">623df67e7936240013148790</series-id>
     <sub-title>Episodio 13</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129151000 +0000" stop="20261129155700 +0000" channel="InvestigationDiscovery.cl">
     <title>El juicio de Karen Read • Un pueblo dividido</title>
@@ -79237,8 +78840,8 @@ Los detalles costosos son el accesorio favorito de Vivica A. Fox en su casa de L
     <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
     <sub-title>Mister, why did you lie to me?</sub-title>
     <category>Series</category>
-    <category>Romantic comedy</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129152400 +0000" stop="20261129154800 +0000" channel="DiscoveryWorld.cl">
     <title>Pantano: se vende • Playa contra pantano</title>
@@ -80874,6 +80477,20 @@ El diseñador, Vern Yip, junto a un agente de bienes raíces local, recorren tre
     <title lang="es">La mejor inversión</title>
     <title lang="en">Bang for Your Buck</title>
   </programme>
+  <programme channel="DramasCoreanos.cl" start="20261129162300 +0000" stop="20261129173500 +0000">
+    <title>Oh My Venus LATAM</title>
+    <episode-num system="onscreen">S01E14</episode-num>
+    <episode-num system="pluto">623df6807936240013148797</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Por fin aparece Young-ho y Ju-eun no lo dejará alejarse de ella. Pasan la Navidad con todos sus amigos tratando de compensar todo el tiempo que perdieron.</desc>
+    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">623df67e7936240013148790</series-id>
+    <sub-title>Episodio 14</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
+  </programme>
   <programme start="20261129162300 +0000" stop="20261129181900 +0000" channel="HBO.cl">
     <title>Super Mario Galaxy: La película</title>
     <desc>Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
@@ -81009,6 +80626,20 @@ El diseñador, Vern Yip, junto a un agente de bienes raíces local, recorren tre
       <value>C</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0841_fallback.jpg" />
+  </programme>
+  <programme channel="DramasCoreanosTeen.cl" start="20261129162900 +0000" stop="20261129173500 +0000">
+    <title>Shopping King Louie</title>
+    <episode-num system="onscreen">S01E14</episode-num>
+    <episode-num system="pluto">65aea0812e62fe00136c853f</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
+    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
+    <sub-title>Shall we get married? Bok Shil, are you okay with it?</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129163000 +0000" stop="20261129180000 +0000" channel="TVN.cl">
     <title>24 horas al día</title>
@@ -82581,6 +82212,34 @@ Inspirada por la belleza del valle de Hudson, una artista y su prometida buscan 
   <programme channel="ENTComedy.cl" start="20261129173200 +0000" stop="20261129192000 +0000">
     <title lang="es">Cantando bajo la lluvia</title>
   </programme>
+  <programme channel="DramasCoreanos.cl" start="20261129173500 +0000" stop="20261129184400 +0000">
+    <title>Oh My Venus LATAM</title>
+    <episode-num system="onscreen">S01E15</episode-num>
+    <episode-num system="pluto">623dfd93ef11000014d01a40</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Young-ho y Ju-eun disfrutan pasando tiempo juntos y saliendo en una cita.</desc>
+    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">623df67e7936240013148790</series-id>
+    <sub-title>Episodio 15</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
+  </programme>
+  <programme channel="DramasCoreanosTeen.cl" start="20261129173500 +0000" stop="20261129184400 +0000">
+    <title>Shopping King Louie</title>
+    <episode-num system="onscreen">S01E15</episode-num>
+    <episode-num system="pluto">65ae9f2a5884b400136811b0</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
+    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
+    <sub-title>I shouldn't regain my memory.</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
+  </programme>
   <programme start="20261129173600 +0000" stop="20261129183500 +0000" channel="TNTSeries.cl">
     <title>CSI: Miami • Delko for the Defense</title>
     <sub-title>Delko for the Defense</sub-title>
@@ -83540,15 +83199,15 @@ Inspirada por la belleza del valle de Hudson, una artista y su prometida buscan 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129180200 +0000" stop="20261129181300 +0000" channel="DiscoveryKids.cl">
     <title>Talking Tom Heroes: Los Superpoderosos • No es día de mostrar y contar</title>
@@ -84626,6 +84285,34 @@ Una pareja está buscando una casa frente al mar en la bahía de Narragansett de
       <value>B</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasagacrepusculoamanecerparte2.jpg" />
+  </programme>
+  <programme channel="DramasCoreanos.cl" start="20261129184400 +0000" stop="20261129195100 +0000">
+    <title>Oh My Venus LATAM</title>
+    <episode-num system="onscreen">S01E16</episode-num>
+    <episode-num system="pluto">623dfd8cef11000014d0191a</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Joo Eun y Young Ho están listos para pasar el resto de sus vidas juntos, pero un obstáculo se interpone en su camino: la abuela de Young Ho.</desc>
+    <icon src="https://images.pluto.tv/series/623df67e7936240013148790/tile_1769212802209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">623df67e7936240013148790</series-id>
+    <sub-title>Episodio 16</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
+  </programme>
+  <programme channel="DramasCoreanosTeen.cl" start="20261129184400 +0000" stop="20261129195300 +0000">
+    <title>Shopping King Louie</title>
+    <episode-num system="onscreen">S01E16</episode-num>
+    <episode-num system="pluto">65aea8ea2e62fe00136c9a54</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Shopaholic Louis sigue a Louis, un rico adicto a las compras que pierde la memoria y se queda sin hogar. Su inesperado romance con Koh Bok-shil, una humilde campesina, resalta la inestimable naturaleza del amor verdadero más allá de la riqueza material.</desc>
+    <icon src="https://images.pluto.tv/series/65ae93dfa40ff7001370015e/tile_1769467321466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65ae93dfa40ff7001370015e</series-id>
+    <sub-title>I will tell you forever.</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261129184400 +0000" stop="20261129204300 +0000" channel="HBOXtreme.cl">
     <title>Asesino sin memoria</title>
@@ -86210,6 +85897,20 @@ Los diseñadores se unen para renovar espacios interiores y exteriores para due�
     <episode-num system="onscreen">S1E5</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0706_fallback.jpg" />
   </programme>
+  <programme channel="DramasCoreanos.cl" start="20261129195100 +0000" stop="20261129210600 +0000">
+    <title>She Was Pretty</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">65a96b595884b4001349b5eb</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Hye-jin, antaño privilegiada, trabaja a tiempo parcial y vive con una amiga. Cuando su amor de la infancia, Sung-joon, quiere verla, envía a su amiga en su lugar. Al conseguir un trabajo mejor, descubre que Sung-joon es su jefe y la trata mal.</desc>
+    <icon src="https://images.pluto.tv/series/65a96b585884b4001349b5cc/tile_1769467321653.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65a96b585884b4001349b5cc</series-id>
+    <sub-title>Did Director Jo choose me for this?</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
+  </programme>
   <programme start="20261129195200 +0000" stop="20261129203900 +0000" channel="InvestigationDiscovery.cl">
     <title>Desaparecidos • Perdida en sus secretos</title>
     <sub-title>Perdida en sus secretos</sub-title>
@@ -86231,6 +85932,20 @@ Los diseñadores se unen para renovar espacios interiores y exteriores para due�
       <value>TVPG</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desaparecidos.jpg" />
+  </programme>
+  <programme channel="DramasCoreanosTeen.cl" start="20261129195300 +0000" stop="20261129210700 +0000">
+    <title>W - Two Worlds Apart</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">65a820e7b8685b0013a505e0</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El cruce entre el mundo virtual de "W" y el mundo real crea todo tipo de situaciones inesperadas que desembocan en conflictos y peligros.</desc>
+    <icon src="https://images.pluto.tv/series/65a6d7d008d0ab00136db883/tile_1769467321499.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65a6d7d008d0ab00136db883</series-id>
+    <sub-title>The teacher has disappeared!</sub-title>
+    <category>Drama</category>
+    <category>Romance</category>
+    <category>Series</category>
   </programme>
   <programme start="20261129195400 +0000" stop="20261129215100 +0000" channel="Cinemax.cl">
     <title>El Caza Recompensas</title>
@@ -87971,15 +87686,15 @@ Una pareja de Kentucky busca su refugio familiar ideal en Treasure Cay. Están b
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261129210000 +0000" stop="20261130000000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261129210000 +0000" stop="20261130000000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261129210000 +0000" stop="20261130000000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261129210500 +0000" stop="20261129212800 +0000" channel="Tooncast.cl">
     <title>Mansión Foster para amigos imaginarios • El desastre de queso</title>
@@ -88023,6 +87738,34 @@ Una pareja de Kentucky busca su refugio familiar ideal en Treasure Cay. Están b
       <value>TVG</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme channel="DramasCoreanos.cl" start="20261129210600 +0000" stop="20261129222200 +0000">
+    <title>She Was Pretty</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">65a96b675884b4001349ba76</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Hye-jin, antaño privilegiada, trabaja a tiempo parcial y vive con una amiga. Cuando su amor de la infancia, Sung-joon, quiere verla, envía a su amiga en su lugar. Al conseguir un trabajo mejor, descubre que Sung-joon es su jefe y la trata mal.</desc>
+    <icon src="https://images.pluto.tv/series/65a96b585884b4001349b5cc/tile_1769467321653.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65a96b585884b4001349b5cc</series-id>
+    <sub-title>Do I have to see Jisung-joon's face every day from now on?</sub-title>
+    <category>Series</category>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
+  </programme>
+  <programme channel="DramasCoreanosTeen.cl" start="20261129210700 +0000" stop="20261129222100 +0000">
+    <title>W - Two Worlds Apart</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">65a820eab8685b0013a506d1</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El cruce entre el mundo virtual de "W" y el mundo real crea todo tipo de situaciones inesperadas que desembocan en conflictos y peligros.</desc>
+    <icon src="https://images.pluto.tv/series/65a6d7d008d0ab00136db883/tile_1769467321499.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">65a6d7d008d0ab00136db883</series-id>
+    <sub-title>I found it properly, the key to my life.</sub-title>
+    <category>Drama</category>
+    <category>Romance</category>
+    <category>Series</category>
   </programme>
   <programme start="20261129211000 +0000" stop="20261129212000 +0000" channel="CartoonNetwork.cl">
     <title>El increíble mundo de Gumball • El responsable</title>
@@ -92307,15 +92050,15 @@ Mike, Jen y Rich ayudan a una pareja a renovar su casa de 1666 que está plagada
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130000000 +0000" stop="20261130030000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130000000 +0000" stop="20261130030000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130000000 +0000" stop="20261130030000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130000200 +0000" stop="20261130010000 +0000" channel="DiscoveryTurbo.cl">
     <title>Discovery Turbo</title>
@@ -97035,15 +96778,15 @@ Una pareja profesional con un niño pequeño, busca un hogar definitivo en la he
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130030000 +0000" stop="20261130060000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130030000 +0000" stop="20261130060000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130030000 +0000" stop="20261130060000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130030500 +0000" stop="20261130044300 +0000" channel="Discovery.cl">
     <title>Supervivencia al desnudo: Náufragos • Veneno que brota y quema</title>
@@ -101156,15 +100899,15 @@ Inspirada por la belleza del valle de Hudson, una artista y su prometida buscan 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130060000 +0000" stop="20261130090000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130060000 +0000" stop="20261130090000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130060000 +0000" stop="20261130090000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130060400 +0000" stop="20261130064800 +0000" channel="HGTV.ar">
     <desc lang="es">S5 E4 — Chocolate, fibra de vidrio, cristal
@@ -105970,15 +105713,15 @@ Una familia de California está ansiosa por mudarse a Colorado Springs. Están b
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130090000 +0000" stop="20261130120000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130090000 +0000" stop="20261130120000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130090000 +0000" stop="20261130120000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130090500 +0000" stop="20261130093000 +0000" channel="Nick.cl">
     <title>Danger Force • Fuerza troyana</title>
@@ -110687,15 +110430,15 @@ Esta increíble variedad de casas de todo el mundo incluye una casa australiana 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130120000 +0000" stop="20261130150000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130120000 +0000" stop="20261130150000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130120000 +0000" stop="20261130150000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130120200 +0000" stop="20261130140300 +0000" channel="Cinemax.cl">
     <title>La carretera</title>
@@ -115976,15 +115719,15 @@ Una familia se enamoró del encanto de una casa que parecía sacada de un progra
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130150000 +0000" stop="20261130180000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130150000 +0000" stop="20261130180000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130150000 +0000" stop="20261130180000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130150100 +0000" stop="20261130152800 +0000" channel="WarnerChannel.cl">
     <title>Two and a Half Men • Argumentos para un rapidito</title>
@@ -120673,15 +120416,15 @@ Después de años de intentarlo, Davina convenció a su madre de mudarse al vall
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261130210000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130180000 +0000" stop="20261130210000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130210000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130180500 +0000" stop="20261130193500 +0000" channel="SONYMOVIES.uy">
     <title>Hombres de Negro 2</title>
@@ -125160,15 +124903,15 @@ Mientras tanto, Oh Jin Pyo y Seo Eun Joo son una pareja de casados. Ambos son de
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201000000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261130210000 +0000" stop="20261201000000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261201000000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261130210100 +0000" stop="20261130213400 +0000" channel="DisneyChannel.cl">
     <title>Los vecinos Green • Chicas bravas / Suéter grande</title>
@@ -129843,15 +129586,15 @@ El propietario de una casa con chimenea central de 1707 le dice a Mike que quier
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201000000 +0000" stop="20261201030000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201000000 +0000" stop="20261201030000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201030000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201000500 +0000" stop="20261201001000 +0000" channel="Mega.cl">
     <title>El tiempo</title>
@@ -134436,15 +134179,15 @@ Una pareja con un hijo busca la casa de montaña ideal para criar a su familia e
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201030000 +0000" stop="20261201060000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201030000 +0000" stop="20261201060000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201060000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201030100 +0000" stop="20261201040000 +0000" channel="AE.cl">
     <title>A&amp;E</title>
@@ -135983,15 +135726,15 @@ Después de años de intentarlo, Davina convenció a su madre de mudarse al vall
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201060000 +0000" stop="20261201090000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201060000 +0000" stop="20261201090000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201060000 +0000" stop="20261201090000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201060400 +0000" stop="20261201064800 +0000" channel="HGTV.ar">
     <desc lang="es">S5 E5 — Roca, árbol, nave espacial
@@ -137463,15 +137206,15 @@ Una pareja deja atrás la estresante vida de la ciudad para disfrutar de vistas 
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201090000 +0000" stop="20261201120000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201090000 +0000" stop="20261201120000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201090000 +0000" stop="20261201120000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201091600 +0000" stop="20261201111500 +0000" channel="FX.cl">
     <title>Al Mejor Postor</title>
@@ -138815,15 +138558,15 @@ Vemos una fábrica mexicana convertida en una casa de lujo llena de arte popular
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201150000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201120000 +0000" stop="20261201150000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201120000 +0000" stop="20261201150000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201121500 +0000" stop="20261201134200 +0000" channel="Cinemax.cl">
     <title>Los pingüinos de Madagascar</title>
@@ -139991,15 +139734,15 @@ Mientras tanto, Oh Jin Pyo y Seo Eun Joo son una pareja de casados. Ambos son de
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201150000 +0000" stop="20261201180000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201180000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201150000 +0000" stop="20261201180000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201151500 +0000" stop="20261201153800 +0000" channel="HGTV.ar">
     <desc lang="es">S3 E8 — Celebrando con Jamie Foxx, Patti Stanger y Cesar Millan
@@ -141270,15 +141013,15 @@ Una pareja está lista para cambiar su apartamento por una casa con mucho terren
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201180000 +0000" stop="20261201210000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201180000 +0000" stop="20261201210000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201210000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201180200 +0000" stop="20261201202200 +0000" channel="FX.cl">
     <title>Tolkien</title>
@@ -142672,15 +142415,15 @@ Mientras tanto, Oh Jin Pyo y Seo Eun Joo son una pareja de casados. Ambos son de
     <desc lang="es">Información continua las 24 horas.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261201210000 +0000" stop="20261202000000 +0000" channel="NTV.cl">
-    <title lang="es">NTV.cl: Programación General</title>
-    <desc lang="es">Transmisión continua.</desc>
-    <category lang="es">Variado</category>
-  </programme>
   <programme start="20261201210000 +0000" stop="20261202000000 +0000" channel="T13Noticias.cl">
     <title lang="es">T13 En Vivo: Noticias T13</title>
     <desc lang="es">Actualidad y noticias nacionales e internacionales.</desc>
     <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201210000 +0000" stop="20261202000000 +0000" channel="NTV.cl">
+    <title lang="es">NTV.cl: Programación General</title>
+    <desc lang="es">Transmisión continua.</desc>
+    <category lang="es">Variado</category>
   </programme>
   <programme start="20261201211000 +0000" stop="20261201220000 +0000" channel="UniversalTV.cl">
     <title>Chicago P.D • No debería haber estado sola</title>
@@ -143029,6 +142772,11 @@ El jardín de ensueño de una pareja vino con una casa adjunta que es una pesadi
     <desc>https://iptv-epg.org/help</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
+  <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="FOODNETWORK.uy">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -143358,6 +143106,21 @@ Los diseñadores deben transformar habitaciones blancas solo con lo que encuentr
       <value>14</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0815_fallback.jpg" />
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261201230000 +0000" stop="20261202030000 +0000" channel="LaRed.cl">
     <title>La Red</title>
@@ -143823,6 +143586,21 @@ Mike, Jen y Rich consideran dos casas que no podrían ser más diferentes entre 
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pawpatrolpatrulladecachorros.jpg" />
   </programme>
+  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261202000000 +0000" stop="20261202040000 +0000" channel="TVN.cl">
     <title>TVN</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
@@ -144165,6 +143943,21 @@ Un piloto y un auxiliar de vuelo se sorprenden con la renovación de una cocina 
     <icon src="https://iptv-epg.org/images/CnfssCv4fAiMRALAm0DohMynAaDZ2CrbBB2i9-sZ9OFyXYUo-mzZwSf0nJ0r7pnfn6lQQbgvWqy6CCBfQ2-EcW0WpJyaRCtY9THkqqsaLLHfOUlKVHOFc86tyqqqqTv9JYlfd-ln1Xeo06WHQsqOzMdRRPl0OtEvpZ6zIJUjOt7N6yJCfp7E" />
     <title lang="es">Primos al rescate: cocinas desastrosas</title>
     <title lang="en">America's Most Desperate Kitchens</title>
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261202010000 +0000" stop="20261202050000 +0000" channel="TNTSports.cl">
     <title>TNT Sports</title>
@@ -144610,6 +144403,21 @@ Eche un vistazo al interior de algunas casas increíbles con habitaciones tipo c
       <value>TVY</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0307_fallback.jpg" />
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261202020000 +0000" stop="20261202023000 +0000" channel="NickJr.bo">
     <title>Deer Squad</title>
@@ -145066,6 +144874,21 @@ Una pareja profesional con un niño pequeño, busca un hogar definitivo en la he
     <episode-num system="onscreen">T21 E21</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lossimpsons.jpg" />
   </programme>
+  <programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261202030000 +0000" stop="20261202070000 +0000" channel="LaRed.cl">
     <title>La Red</title>
     <desc>Un espacio que brinda información sobre los acontecimientos y los detalles más importantes en el mundo del entretenimiento. Los presentadores hablan sin tapujos sobre los protagonistas de la farándula y todo el ambiente del espectáculo.</desc>
@@ -145463,6 +145286,21 @@ Una pareja de recién casados busca una casa en la montaña en Wasatch Range cer
     <icon src="https://iptv-epg.org/images/JQ-wWkRu-pZJN1Rrm5WZ5SWAU70N2EEJoNptwq0ORh4_aeLIKtbBte2fRRLKVtT7HBi1qF6VOYVPNokNG5nuRkdebV9DpRMHdJhrOhWNW5fDy0j9egW3qyfF_61_cLB3qwBI9cxywzF_k9KMzW2hB9cIqdQ4DfqAC3PKB4r77EPV4DlVFXDc2C-Cks5_L-RJR55_" />
     <title lang="es">Nuestro hogar en la montaña</title>
     <title lang="en">Mountain Life</title>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202050000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202050000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202050000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261202040000 +0000" stop="20261202080000 +0000" channel="TVN.cl">
     <title>TVN</title>
@@ -145927,6 +145765,21 @@ Los diseñadores deben transformar habitaciones blancas solo con lo que encuentr
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/moonfall.jpg" />
   </programme>
+  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="DIRECTVSports.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261202050000 +0000" stop="20261202090000 +0000" channel="TNTSports.cl">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
@@ -146296,6 +146149,16 @@ Una pareja está lista para cambiar su apartamento por una casa con mucho terren
       <value>AA</value>
     </rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/theamazingrace.jpg" />
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202070000 +0000" channel="24Horas.cl">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202070000 +0000" channel="FOODNETWORK.uy">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261202060000 +0000" stop="20261202100000 +0000" channel="TNTSportsPremium.cl">
     <title>TNT Sports Premium Chile</title>
