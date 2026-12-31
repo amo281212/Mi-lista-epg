@@ -456,7 +456,7 @@ DESFASE_CANALES = {
     'Canal13.cl': 0,
     'AMC.cl': -3,
     'Cinecanal.cl': 0,
-    'Cinemax.cl': -1,
+    'Cinemax.cl': -2,
     'Golden.cl': -1,
     'GoldenEdge.cl': 1,
     'HBO.cl': 0,
